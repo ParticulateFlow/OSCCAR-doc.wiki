@@ -1,6 +1,6 @@
-# A loose collection of magical linux shell stuff that might come in handy
+A loose collection of magical linux shell stuff that might come in handy
 
-## Find and open all files which need a manual merge conflict resolution
+# Find and open all files which need a manual merge conflict resolution
 
 We can split our task into smaller, easier tasks. We start from the set of all files and narrow our selection down until we get the set of files that meet the above stated criterion.
 
